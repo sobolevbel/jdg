@@ -53,6 +53,27 @@ tags:
     spec-ustawy сохранено и после её сворачивания 5 марта 2026 года
     ([коммуникат Мазовецкого воеводского ужонда][22]).
 
+### Карта CUKR для граждан Украины
+
+Граждане Украины со статусом UKR могут получить отдельную карту побыту
+CUKR (с пометкой «poprzednio posiadacz ochrony czasowej»). Это более
+стабильное основание, чем временная защита:
+
+- карта действует **3 года** с даты выдачи, даёт полный доступ к рынку
+  труда и право вести JDG на тех же условиях, что и граждане Польши;
+- внесек подаётся только электронно через MOS, начиная с 4 мая 2026 года;
+  по данным [biznes.gov.pl][24] — до 4 марта 2027 года;
+- условия, все одновременно: статус UKR был у вас 4 июня 2025 года, длился
+  без перерыва не меньше 365 дней и действует на дату подачи внеска и на
+  дату выдачи карты;
+- сборы: 340 zł opłaty skarbowej и 100 zł за саму карту, освобождений нет;
+- с получением карты статус UKR меняется на CUKR; zezwolenie отменяют,
+  если выехать из Польши на 6 месяцев и дольше.
+
+При онлайн-регистрации JDG с картой CUKR прикладывается её скан.
+Процедура и ответы на частые вопросы — на [странице UdSC о CUKR][25] и в
+[Q&A UdSC][26].
+
 ## Общие советы по подготовке документов
 
 * Документы должны быть переведены у присяжного переводчика (tłumacz przysięgły). Список всех переводчиков Польши
@@ -404,3 +425,6 @@ ZUS декларацией ZCNA), место проживания и доста�
 [21]: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001044
 [22]: https://migrant.wsc.mazowieckie.pl/pl/komunikaty/zmiany-w-szczegolnych-zasadach-dotyczacych-legalnosci-pobytu-obywateli-ukrainy-na
 [23]: https://www.gov.pl/web/udsc/brak-zwrotu-oplaty-skarbowej-w-przypadku-odmowy-udzielenia-zezwolenia-pobytowego-odmowy-zmiany-zezwolenia-na-pobyt-czasowy-i-prace-odmowy-przedluzenia-wizy-lub-odmowy-wydania-wizy-schengen-na-granicy-i-w-przypadku-umorzenia-postepowania-w-takiej-sprawie
+[24]: https://biznes.gov.pl/pl/portal/001466
+[25]: https://www.gov.pl/web/udsc/CUKR-procedura
+[26]: https://www.gov.pl/web/udsc/cukr-QA

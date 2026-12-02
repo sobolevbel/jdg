@@ -36,10 +36,25 @@ The spouse will have the right to work but will not have free access to the labo
 
 #### Professions and their PKWiU codes
 
-- 3D artist — 74.10z
-- motion designer — 59.12.z
-- software developer — 62.01.01
-- illustrator — 74.10.Z
+CEIDG asks for PKD activity codes, not PKWiU. The codes below follow the
+PKD 2025 classification ([full GUS text][19]):
+
+- software developer — 62.10.B (Pozostała działalność w zakresie programowania)
+- game developer — 62.10.A (Działalność w zakresie programowania gier komputerowych)
+- IT consultant, systems architect, administrator — 62.20.B
+- cybersecurity specialist (audits, security testing) — 62.20.A
+- graphic and web designer, illustrator — 74.12.Z (Działalność w zakresie projektowania graficznego i komunikacji wizualnej)
+- 3D artist — 74.12.Z; graphics for animation and video — 59.11.Z
+- motion designer — 59.12.Z
+
+!!! warning "Old PKD 2007 codes"
+    Until 31 December 2026 CEIDG still accepts the old PKD 2007 codes
+    (62.01.Z, 62.02.Z, 74.10.Z, etc.); from 1 January 2027 only PKD 2025
+    codes apply. If your CEIDG entry still has old codes, you can replace
+    them yourself free of charge until the end of 2026 —
+    [how to change PKD codes](jdg_changes.md#changing-pkd-codes). Otherwise
+    CEIDG recodes them automatically using the GUS correspondence keys, and
+    the new code may not match what you actually do ([podatki.gov.pl][20]).
 
 #### Which PKWiU codes qualify for the 12% ryczałt tax rate
 
@@ -250,3 +265,5 @@ Yes. However, when (or if) you register as a VAT payer, the tax office (Urząd S
 [16]: https://www.gov.pl/web/gov/klauzula-przetwarzania-danych-osobowych-udostepnionych-droga-elektroniczna
 [17]: https://poradnikprzedsiebiorcy.pl/-czy-siedziba-firmy-w-mieszkaniu-to-wyzszy-podatek-od-nieruchomosci
 [18]: https://docs.google.com/spreadsheets/d/e/2PACX-1vR9Gd0Kl1l-9St-xgG62V784__KfYYnQqggbCqf2wAfYfMXPzQO6hMQdE-wAJtlX4VM6utlZLcNay8J/pubhtml
+[19]: https://klasyfikacje.stat.gov.pl/static/pkd_25/pdf/KlasyfikacjaPKD2025.pdf
+[20]: https://www.podatki.gov.pl/aktualnosci/sprawdz-swoje-kody-pkd-do-konca-2026-roku-mozesz-je-zmienic-samodzielnie

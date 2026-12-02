@@ -93,8 +93,18 @@ Jednoosobowa działalność gospodarcza это форма бизнеса в По
 - Иностранцы с картой сталого побыта.
 - Иностранцы с ПМЖ (резидентство ЕС).
 - Иностранцы, имеющие PESEL серии UKR.
+- Граждане Украины с картой побыту CUKR.
 - Граждане ЕС и их супруги.
 - Граждане Польши.
+
+!!! warning "Граждане Украины со статусом UKR"
+    С PESEL UKR JDG открывают и ведут на тех же условиях, что и граждане
+    Польши, пока действует временная защита. Сейчас она продлена
+    [до 4 марта 2028 года][11]. Статус UKR теряется, если выехать из Польши
+    больше чем на 30 дней. Если статус закончится, а другого основания
+    вести JDG нет, фирму вычеркнут из CEIDG решением министра
+    ([biznes.gov.pl][12]). Более долгосрочный вариант —
+    [карта CUKR](legalization.md#karta-cukr-dlia-grazhdan-ukrainy).
 
 ## Кто не может открыть JDG
 
@@ -147,3 +157,5 @@ Spółka, sp.z.o.o - аналог ООО, общества с ограничен
 [8]: https://www.biznes.gov.pl/pl
 [9]: https://www.podatki.gov.pl/
 [10]: https://www.zus.pl/
+[11]: https://cudzoziemcy.lublin.uw.gov.pl/pl/aktualnosci/przedluzenie-ochrony-czasowej-do-4-marca-2028-r
+[12]: https://biznes.gov.pl/pl/portal/001466
