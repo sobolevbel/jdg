@@ -113,6 +113,24 @@ the grep targets, not eternal truths.
 | Opłata skarbowa for the decision | 340 zł | rarely changes; for applications filed from 5.03.2026 it is not refunded on refusal/discontinuation (noted on the page) |
 | Private insurance policy minimum | 30 000 EUR | rarely changes |
 
+### Citizens of Ukraine (UKR / CUKR) — files: `index.md`, `legalization.md`, `registration_jdg.md` (+ `.en.md`)
+
+| Figure | As of 2026-12 | Notes |
+|---|---|---|
+| Temporary protection (UKR status) end date | 4 March 2028 | EU Council implementing decision (2026/1912); the EU has extended it yearly around June–August — check UdSC / a voivodeship office news item. Do not confuse with 4 March 2027, which is the end of the statutory extension of *other* documents and of the pre-5.03.2026 UdSC certificates |
+| Loss of UKR status when leaving Poland | more than 30 days | biznes.gov.pl 001466, UdSC cukr-QA |
+| CUKR application window | from 4 May 2026, until 4 March 2027 | the end date is stated only on biznes.gov.pl 001466; UdSC pages give no end date — re-check both |
+| CUKR eligibility | UKR on 4 June 2025, ≥ 365 days without a break, valid on application and issue dates | UdSC cukr-QA |
+| CUKR fees | 340 zł opłata skarbowa + 100 zł card | UdSC cukr-QA |
+| CUKR validity / revocation abroad | 3 years / 6 months or longer abroad | UdSC cukr-QA |
+
+### PKD classification — files: `faq.md`, `registration_jdg.md`, `taxes.md` (+ `.en.md`)
+
+| Figure | As of 2026-12 | Notes |
+|---|---|---|
+| PKD 2007 → PKD 2025 transition deadline | 31 December 2026 | podatki.gov.pl news of 18.11.2026; from 1 January 2027 only PKD 2025 is accepted, so drop the "old codes" warnings in `faq.md` and `registration_jdg.md` after that date |
+| IT codes (PKD 2025) | 62.10.B programming, 62.10.A games, 62.20.B IT consulting, 62.20.A cybersecurity | GUS PKD 2025 classification PDF; stable |
+
 ### Partner terms — file: `accounting.md` (+ `.en.md`)
 
 | Figure | As of 2026-08 | Notes |

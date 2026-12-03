@@ -57,6 +57,29 @@ for submitting the wniosek — they may only come in handy for booking odbiór k
     wind-down on 5 March 2026
     ([announcement of the Masovian voivodeship office][24]).
 
+### CUKR card for citizens of Ukraine
+
+Citizens of Ukraine with UKR status can get a separate CUKR residence card
+(annotated «poprzednio posiadacz ochrony czasowej»). It is a more stable
+basis than temporary protection:
+
+- the card is valid for **3 years** from the date of issue and gives full
+  access to the labour market and the right to run a JDG on the same terms
+  as Polish citizens;
+- the application is filed only electronically via MOS, starting from
+  4 May 2026; according to [biznes.gov.pl][26], until 4 March 2027;
+- conditions, all at once: you held UKR status on 4 June 2025, it lasted
+  without a break for at least 365 days, and it is valid on the day you
+  apply and on the day the card is issued;
+- fees: 340 zł opłata skarbowa and 100 zł for the card itself, with no
+  exemptions;
+- once you receive the card, UKR status changes to CUKR; the permit is
+  revoked if you leave Poland for 6 months or longer.
+
+When registering a JDG online with a CUKR card, attach a scan of the card.
+The procedure and answers to common questions are on the
+[UdSC CUKR page][27] and in the [UdSC Q&A][28].
+
 ## General tips for preparing documents
 
 * Documents must be translated by a sworn translator (tłumacz przysięgły). A list of all sworn translators in Poland
@@ -410,3 +433,6 @@ documents](#general-tips-for-preparing-documents).
 [23]: https://www.gov.pl/web/uw-pomorski/oplaty-do-wnioskow
 [24]: https://migrant.wsc.mazowieckie.pl/pl/komunikaty/zmiany-w-szczegolnych-zasadach-dotyczacych-legalnosci-pobytu-obywateli-ukrainy-na
 [25]: https://www.gov.pl/web/udsc/brak-zwrotu-oplaty-skarbowej-w-przypadku-odmowy-udzielenia-zezwolenia-pobytowego-odmowy-zmiany-zezwolenia-na-pobyt-czasowy-i-prace-odmowy-przedluzenia-wizy-lub-odmowy-wydania-wizy-schengen-na-granicy-i-w-przypadku-umorzenia-postepowania-w-takiej-sprawie
+[26]: https://biznes.gov.pl/pl/portal/001466
+[27]: https://www.gov.pl/web/udsc/CUKR-procedura
+[28]: https://www.gov.pl/web/udsc/cukr-QA

@@ -36,10 +36,25 @@ tags:
 
 #### Профессия и её код PKWiU
 
-- 3D художник - 74.10z
-- моушн художник - 59.12.z
-- программист - 62.01.01
-- иллюстратор - 74.10.Z
+В CEIDG указывают коды деятельности PKD, а не PKWiU. Коды ниже — по
+классификации PKD 2025 ([полный текст GUS][19]):
+
+- программист — 62.10.B (Pozostała działalność w zakresie programowania)
+- разработчик игр — 62.10.A (Działalność w zakresie programowania gier komputerowych)
+- IT-консультант, архитектор систем, администратор — 62.20.B
+- специалист по кибербезопасности (аудиты, тесты безопасности) — 62.20.A
+- графический и веб-дизайнер, иллюстратор — 74.12.Z (Działalność w zakresie projektowania graficznego i komunikacji wizualnej)
+- 3D-художник — 74.12.Z; графика для анимации и видео — 59.11.Z
+- моушн-дизайнер — 59.12.Z
+
+!!! warning "Старые коды PKD 2007"
+    До 31 декабря 2026 года CEIDG принимает и старые коды PKD 2007
+    (62.01.Z, 62.02.Z, 74.10.Z и т.д.), а с 1 января 2027 — только PKD 2025.
+    Если в вашей записи в CEIDG остались старые коды, до конца 2026 года их
+    можно бесплатно заменить самостоятельно —
+    [как изменить коды PKD](jdg_changes.md#izmenenie-kodov-pkd). Иначе CEIDG
+    перекодирует их автоматически по ключам GUS, и новый код может не
+    совпасть с тем, чем вы реально занимаетесь ([podatki.gov.pl][20]).
 
 #### Какие коды PKWiU подходят для 12% налога на ryczałt (рычалт)
 
@@ -274,3 +289,5 @@ TL;DR Нет.
 [16]: https://www.gov.pl/web/gov/klauzula-przetwarzania-danych-osobowych-udostepnionych-droga-elektroniczna
 [17]: https://poradnikprzedsiebiorcy.pl/-czy-siedziba-firmy-w-mieszkaniu-to-wyzszy-podatek-od-nieruchomosci
 [18]: https://docs.google.com/spreadsheets/d/e/2PACX-1vR9Gd0Kl1l-9St-xgG62V784__KfYYnQqggbCqf2wAfYfMXPzQO6hMQdE-wAJtlX4VM6utlZLcNay8J/pubhtml
+[19]: https://klasyfikacje.stat.gov.pl/static/pkd_25/pdf/KlasyfikacjaPKD2025.pdf
+[20]: https://www.podatki.gov.pl/aktualnosci/sprawdz-swoje-kody-pkd-do-konca-2026-roku-mozesz-je-zmienic-samodzielnie

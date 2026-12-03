@@ -7,6 +7,11 @@ tags:
 
 # Site changelog
 
+## December 2026
+
+- UKR status: the [home page][12] now says temporary protection is extended until 4 March 2028 and explains what happens to a JDG when the status ends. The [legalization page][13] has a new section on the CUKR card — conditions, application deadline and fees — and [JDG registration][2] lists the documents to attach with a PESEL UKR.
+- Activity codes updated to the PKD 2025 classification in the [F.A.Q.][14], [JDG registration][2] and [taxes][15]: 62.10.B instead of 62.01.Z for software developers. You can replace old PKD 2007 codes in CEIDG yourself until 31 December 2026; after that CEIDG recodes them automatically.
+
 ## November 2026
 
 - Fixed links to VAT-UE forms and VAT refund rules. Updated the [JDG workflow][11] with the steps for filing VAT-UE online and downloading the UPO.
@@ -222,3 +227,7 @@ tags:
 [9]: infakt_settings.md
 [10]: zus_chorobowe.md
 [11]: workflow.md
+[12]: index.md#who-can-open-a-jdg-in-poland
+[13]: legalization.md#cukr-card-for-citizens-of-ukraine
+[14]: faq.md#professions-and-their-pkwiu-codes
+[15]: taxes.md

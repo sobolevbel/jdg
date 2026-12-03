@@ -82,6 +82,13 @@ Read **Oświadczenie o statusie cudzoziemca** and answer according to your actua
 
 ![Приложение документов и заявление о статусе иностранца][13]
 
+!!! info "If you have a PESEL with UKR status"
+    According to [biznes.gov.pl][59], you do not need to attach documents
+    proving legal stay — scans of the passport pages with your photo and
+    with the entry stamp are enough. With a CUKR card, attach a scan of the
+    card. How long UKR status lasts and what happens to the JDG afterwards
+    is explained on the [home page](index.md#who-can-open-a-jdg-in-poland).
+
 ### 5. Residential address
 
 Click **Dodaj nowy adres**, enter your actual residential address and save the address dialog with **Zapisz**. The country selector also allows a foreign address when that is where you actually live.
@@ -112,6 +119,13 @@ Publication consent is now separate for e-mail, website, phone and other contact
 Click **Wybierz kod PKD**, search by code or a description of the activity, select the appropriate items and click **Zapisz**. Keep one main code; additional codes should describe activities you actually plan to carry out.
 
 ![Поиск актуальных PKD, выбор кода и кнопка Zapisz][18]
+
+!!! tip "Codes for IT"
+    Choose PKD 2025 codes: until the end of 2026 CEIDG still accepts the old
+    PKD 2007 codes, but from 1 January 2027 only the new ones apply.
+    Software developers usually pick **62.10.B** (Pozostała działalność
+    w zakresie programowania), game developers — **62.10.A**. Codes for
+    other professions are in the [F.A.Q.](faq.md#professions-and-their-pkwiu-codes).
 
 ### 8. Correspondence address
 
@@ -424,3 +438,4 @@ If something went wrong or you encountered problems, you can write to the [chat 
 [56]: https://konto.biznes.gov.pl/pl/moje-konto
 [57]: https://konto.biznes.gov.pl/pl/moje-konto/moja-firma/dane-firmy
 [58]: https://www.biznes.gov.pl/pl/portal/03175
+[59]: https://biznes.gov.pl/pl/portal/001466

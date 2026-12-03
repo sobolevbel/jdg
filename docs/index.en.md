@@ -92,8 +92,18 @@ detailed breakdown on the [ZUS](zus.md) page.
 - Foreigners with a permanent residence permit (karta stałego pobytu).
 - Foreigners with long-term EU resident status.
 - Foreigners holding a PESEL in the UKR series.
+- Citizens of Ukraine with a CUKR residence card.
 - EU citizens and their spouses.
 - Citizens of Poland.
+
+!!! warning "Citizens of Ukraine with UKR status"
+    With a PESEL UKR you can open and run a JDG on the same terms as Polish
+    citizens for as long as temporary protection lasts. It is currently
+    extended [until 4 March 2028][11]. You lose UKR status if you leave
+    Poland for more than 30 days. If the status ends and you have no other
+    basis for running a JDG, the business is struck off CEIDG by a decision
+    of the minister ([biznes.gov.pl][12]). A longer-term option is the
+    [CUKR card](legalization.md#cukr-card-for-citizens-of-ukraine).
 
 ## Who cannot open a JDG
 
@@ -145,3 +155,5 @@ Anyone can register a company. You can find more information in the [:telegram: 
 [8]: https://www.biznes.gov.pl/pl
 [9]: https://www.podatki.gov.pl/
 [10]: https://www.zus.pl/
+[11]: https://cudzoziemcy.lublin.uw.gov.pl/pl/aktualnosci/przedluzenie-ochrony-czasowej-do-4-marca-2028-r
+[12]: https://biznes.gov.pl/pl/portal/001466

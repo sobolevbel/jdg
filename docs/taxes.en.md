@@ -94,7 +94,7 @@ request a refund of the 230 PLN VAT paid to the **Manufacturer** from the state.
 You are required to register as a VAT payer in the following cases:
 
 1. Your taxable income (the total of all business income actually received into your account) exceeds 240,000 PLN/year (this limit applies since 2026; previously it was 200,000) and the company you work with is based in Poland (Polish clients). Once you exceed this threshold, you become a VAT payer regardless of future income levels.
-2. One of the PKD codes of your activity is consulting — 62.02.Z.
+2. One of the PKD codes of your activity is consulting — 62.20.B (62.02.Z in the old PKD 2007 classification).
 3. You want to deduct VAT from business purchases (e.g., laptop, phone, furniture, and other items essential for your sole proprietorship).
 
 !!! tip "How to verify registration?"
