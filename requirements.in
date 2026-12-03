@@ -7,5 +7,5 @@ mkdocs-redirects
 mkdocs-static-i18n
 python-slugify
 mkdocs-git-revision-date-localized-plugin
-pyyaml>6
+pyyaml>=6.0.4
 click>=8.5.1
