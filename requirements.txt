@@ -125,7 +125,7 @@ python-dateutil==2.9.0.post0
     # via ghp-import
 python-slugify==9.2.0
     # via -r requirements.in
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   -r requirements.in
     #   mkdocs
