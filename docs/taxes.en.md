@@ -56,6 +56,7 @@ You can generate an account for paying income tax PIT and value-added tax VAT:
 - [https://calculla.com/polish_net_gross_earnings_calculator](https://calculla.com/polish_net_gross_earnings_calculator)
 - [https://zarobki.pracuj.pl/kalkulator-wynagrodzen](https://zarobki.pracuj.pl/kalkulator-wynagrodzen)
 - [https://jakipit.pl/](https://jakipit.pl/)
+- [JDG calculator for 2027: ZUS, health contribution and PIT on skala, liniowy and ryczałt](https://jdgua.pl/en/kalkulator-jdg/)
 
 ## Podatek dochodowy Certificate of No Tax Arrears
 
