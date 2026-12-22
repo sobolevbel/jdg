@@ -56,6 +56,7 @@ tags:
 - [https://calculla.com/polish_net_gross_earnings_calculator](https://calculla.com/polish_net_gross_earnings_calculator)
 - [https://zarobki.pracuj.pl/kalkulator-wynagrodzen](https://zarobki.pracuj.pl/kalkulator-wynagrodzen)
 - [https://jakipit.pl/](https://jakipit.pl/)
+- [Калькулятор JDG на 2027 год: ZUS, składka zdrowotna и PIT на skala, liniowy и ryczałt](https://jdgua.pl/ru/kalkulator-jdg/)
 
 ## Podatek dochodowy справка об отсутствии задолженности
 
