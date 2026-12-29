@@ -27,6 +27,9 @@ exclude = [
   "^https://www\\.zus\\.pl/baza-wiedzy/biezace-wyjasnienia-komorek-merytorycznych/wakacje-skladkowe-pytania-i-odpowiedzi$",
   # ZUS Lodz map opens in a browser, but Google rejects requests from CI (403).
   "^https://goo\\.gl/maps/4NgWUKNUF2MVeD47A$",
+  # Open in a browser, but reject requests from CI (403).
+  "^https://www\\.siepomaga\\.pl/",
+  "^https://(kalkulatory|klasyfikacje)\\.gofin\\.pl/",
   "^https://twojajdg\\.pl",
   "^https://.*\\.infakt\\.pl",
   "^https://.*mazowieckie\\.pl",
