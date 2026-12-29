@@ -320,6 +320,6 @@ Ustawienia => Podatki => ZUS
 [28]: images/zus_obnizone_skladki/15_wybor_zua.png
 [29]: images/zus_obnizone_skladki/16_zua_weryfikacja.png
 [30]: https://pacjent.gov.pl/jak-ubezpieczyc-czlonka-rodziny
-[31]: https://pacjent.gov.pl/internetowe-konto-pacjenta/sprawdz-ubezpieczenie
+[31]: https://pacjent.gov.pl/internetowe-konto-pacjenta
 [32]: zus_login.md
 [33]: images/zus_login/03_eplatnik.jpg

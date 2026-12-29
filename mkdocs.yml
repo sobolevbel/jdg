@@ -53,6 +53,12 @@ nav:
   - Что нового: whatsnew.md
   - ♥&nbsp;Поддержать: support.md
 
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    anchors: warn
+
 theme:
   name: material
   custom_dir: overrides

@@ -220,6 +220,6 @@ See [error collection][22].
 [23]: zus_next_level.md#zus-insurance-title-codes-table
 [24]: images/zus_duzy/10_kartoteka_zaktualizowana.png
 [25]: https://pacjent.gov.pl/jak-ubezpieczyc-czlonka-rodziny
-[26]: https://pacjent.gov.pl/internetowe-konto-pacjenta/sprawdz-ubezpieczenie
+[26]: https://pacjent.gov.pl/internetowe-konto-pacjenta
 [27]: zus_login.md
 [28]: images/zus_login/03_eplatnik.jpg
