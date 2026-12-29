@@ -7,6 +7,10 @@ tags:
 
 # Site changelog
 
+## December 2026
+
+- Fixed the Internetowe Konto Pacjenta link in the guides on switching to [składki preferencyjne](zus_obnizone_skladki.md) and [duży ZUS](zus_duzy.md).
+
 ## November 2026
 
 - Fixed links to VAT-UE forms and VAT refund rules. Updated the [JDG workflow][11] with the steps for filing VAT-UE online and downloading the UPO.

@@ -6,13 +6,43 @@ on:
     tags: [ v* ]
   pull_request:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 env:
   CI: true
   ENABLE_SOCIAL: true
   ENABLE_OPTIMIZE: true
+  # Hide the ProperDocs banner printed by mkdocs-redirects.
+  DISABLE_MKDOCS_2_WARNING: true
 
+# Build the site only once per job: the optimize plugin may crash
+# when a second build reuses its image cache.
 jobs:
   build:
+    if: github.repository != 'sobolevbel/jdg' || github.ref != 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: 3.12
+          cache: 'pip'
+
+      - run: pip install -r requirements.txt
+      - run: python -m mkdocs build --strict --verbose
+
+  deploy:
+    if: github.repository == 'sobolevbel/jdg' && github.ref == 'refs/heads/master'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -24,7 +54,4 @@ jobs:
           cache: 'pip'
 
       - run: pip install -r requirements.txt
-      - run: python -m mkdocs build --verbose
-
-      - if: github.ref == 'refs/heads/master'
-        run: python -m mkdocs gh-deploy --force
+      - run: python -m mkdocs gh-deploy --force --strict

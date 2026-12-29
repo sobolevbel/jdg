@@ -222,6 +222,6 @@ tags:
 [18]: zus_errors.md
 [19]: https://justandrei.github.io/coffee
 [20]: https://pacjent.gov.pl/jak-ubezpieczyc-czlonka-rodziny
-[21]: https://pacjent.gov.pl/internetowe-konto-pacjenta/sprawdz-ubezpieczenie
+[21]: https://pacjent.gov.pl/internetowe-konto-pacjenta
 [22]: zus_login.md
 [23]: images/zus_login/03_eplatnik.jpg
