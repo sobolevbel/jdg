@@ -58,7 +58,11 @@ The spouse will have the right to work but will not have free access to the labo
 
 #### A life-hack for finding PKWiU codes
 
-A handy trick to avoid mistakes with PKD codes: find a company that operates in your field and look it up on CEIDG or KRS. This way, it is hard to go wrong, and you can borrow ideas for additional codes to include.
+To find ideas for PKD codes, look up a company operating in your field in CEIDG or KRS.
+Check the classification version: new registrations use PKD 2025, and some older entries
+still have PKD 2007. See the [PKD migration note in the registration guide][19].
+PKD describes business activities; PKWiU classifies goods and services and is a separate
+classification. A PKD code alone does not determine the ryczałt rate.
 
 ### Can I work through an incubator and JDG at the same time
 
@@ -250,3 +254,4 @@ Yes. However, when (or if) you register as a VAT payer, the tax office (Urząd S
 [16]: https://www.gov.pl/web/gov/klauzula-przetwarzania-danych-osobowych-udostepnionych-droga-elektroniczna
 [17]: https://poradnikprzedsiebiorcy.pl/-czy-siedziba-firmy-w-mieszkaniu-to-wyzszy-podatek-od-nieruchomosci
 [18]: https://docs.google.com/spreadsheets/d/e/2PACX-1vR9Gd0Kl1l-9St-xgG62V784__KfYYnQqggbCqf2wAfYfMXPzQO6hMQdE-wAJtlX4VM6utlZLcNay8J/pubhtml
+[19]: registration_jdg.md

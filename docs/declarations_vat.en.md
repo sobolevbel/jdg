@@ -23,9 +23,17 @@ VAT = Value Added Tax.
     - from **January 1, 2027** — the smallest businesses (invoiced sales up to 10 000 zł
       brutto per month) — until that date they can keep issuing invoices the old way.
 
-    Until December 31, 2026 a transition period applies: no penalties for violations,
-    invoices from cash registers outside KSeF and the offline24 mode are allowed. inFakt
-    and wFirma are integrated with KSeF — invoices are sent to the system automatically.
+    - Through **December 31, 2026**, the transitional exception for invoices issued
+      using cash registers outside KSeF applies.
+    - The [offline24 mode][15] remains available after 2026.
+    - From **January 1, 2027**, payments covered by the [KSeF payment rules][16]
+      between active VAT taxpayers must include the KSeF invoice number or a collective
+      identifier in the payment reference (including a December e-invoice paid in January).
+    - The [published amendment][14] postpones the monetary penalties under
+      Art. 106ni of the VAT Act until **January 1, 2028**; this does not postpone
+      the other KSeF obligations.
+
+    inFakt and wFirma are integrated with KSeF — invoices are sent to the system automatically.
     Details at [ksef.podatki.gov.pl][1].
 
 ## VAT (Polish)
@@ -162,3 +170,6 @@ Coming soon...
 [11]: https://pomoc.wfirma.pl/-jak-zaksiegowac-zakup-towarow-od-kontrahenta-z-ue
 [12]: https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/podatek-od-towarow-i-uslug-17086198/art-100
 [13]: https://podatki.gov.pl/podatki-firmowe/vat/formularze-vat#VATUE
+[14]: https://eli.gov.pl/eli/DU/2026/1745/ogl
+[15]: https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/tryb-offline24/
+[16]: https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/

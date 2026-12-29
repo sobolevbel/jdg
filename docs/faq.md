@@ -58,9 +58,12 @@ tags:
 
 #### Life-hack в поиске PKWiU кодов
 
-Небольшой life-hack как не прогадать с кодами PKD: находите фирму, которая работает
-в вашей сфере и проверяете её по CEIDG или KRS: так будет сложно ошибиться и можно
-подсмотреть идеи что ещё вписать.
+Для поиска подходящих кодов PKD можно посмотреть компанию из вашей сферы в CEIDG или KRS.
+Проверяйте версию классификатора: при новой регистрации используется PKD 2025,
+а в старых записях могут ещё встречаться PKD 2007. См.
+[разъяснение о переходе на PKD 2025 в инструкции по регистрации][19].
+PKD описывает виды деятельности, а PKWiU классифицирует товары и услуги.
+Сам по себе код PKD не определяет ставку ryczałt.
 
 ### Можно ли одновременно работать через инкубатор и JDG
 
@@ -274,3 +277,4 @@ TL;DR Нет.
 [16]: https://www.gov.pl/web/gov/klauzula-przetwarzania-danych-osobowych-udostepnionych-droga-elektroniczna
 [17]: https://poradnikprzedsiebiorcy.pl/-czy-siedziba-firmy-w-mieszkaniu-to-wyzszy-podatek-od-nieruchomosci
 [18]: https://docs.google.com/spreadsheets/d/e/2PACX-1vR9Gd0Kl1l-9St-xgG62V784__KfYYnQqggbCqf2wAfYfMXPzQO6hMQdE-wAJtlX4VM6utlZLcNay8J/pubhtml
+[19]: registration_jdg.md

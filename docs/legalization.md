@@ -36,15 +36,16 @@ tags:
 ### Несколько рекомендуемых условий для легализации
 
 1. Активное ведение ИП не менее 3 месяцев
-2. Нужно заработать 12 средних месячных зарплат в `gospodarce narodowej` брутто, опубликованной GUS, в воеводстве, в котором подаете заявление на ВНЖ, согласно [Art. 142. закона об иностранцах][1]
+2. По критерию дохода согласно [Art. 142 закона об иностранцах][1] бизнес должен получить за налоговый год перед подачей не менее 12 средних месячных зарплат брутто в `gospodarce narodowej`. Берите показатель GUS за календарный год перед подачей в воеводстве, где у предприятия находится юридический адрес или место жительства. Закон также предусматривает альтернативы по числу работников или возможности выполнить эти условия в будущем.
 
 !!! note
-    Официально опубликованную информацию о средней месячной зарплате по воеводствам можно найти на официальном сайте GUS в разделе опубликованных документов [Opracowania sygnalne -> Komunikaty i Obwieszczenia -> Lista komunikatów i obwieszczeń][2]. Пример названия документа: `Obwieszczenie w sprawie wysokości przeciętnego miesięcznego wynagrodzenia brutto w gospodarce narodowej w województwach w 2024 roku`.
+    GUS публикует средние месячные зарплаты по воеводствам в разделе [Opracowania sygnalne -> Komunikaty i Obwieszczenia -> Lista komunikatów i obwieszczeń][2].
 
-    Либо воспользоваться [страницей поиска GUS][3] и ввести ключевым словом `Obwieszczenie w sprawie wysokości przeciętnego miesięcznego wynagrodzenia brutto w gospodarce narodowej w województwach` и выбрать самый актуальный документ.
+    Воспользуйтесь [страницей поиска GUS][3] с ключевой фразой `Obwieszczenie w sprawie przeciętnego miesięcznego wynagrodzenia brutto w gospodarce narodowej w województwach` и выберите таблицу за календарный год перед подачей, а не просто последний опубликованный документ.
 
-    На момент (19.11.2025) [актуальный документ][4] содержит среднюю зарплату по воеводствам за 2024 год, из которого следует, что эквивалент 12 зарплат для воеводства Варминско-Мазурского составляет **85 606,80** злотых, для Лодзинского **91 759,44** злотых, а для Мазовецкого **113 867,28** злотых.
-    Страница с документом содержит ссылки на подобные документы предыдущих годов, что наводит на мысль, что по этой же ссылке можно будет легко попасть в свежий документ следующего года.
+    [Официальная таблица за 2025 год][4] даёт следующие примеры суммы 12 зарплат для заявлений, поданных в **2026 году**: Варминско-Мазурское воеводство **93 592,92** злотых, Лодзинское **100 003,92** злотых, Мазовецкое **123 965,40** злотых.
+
+    Для заявлений в 2027 году нужен показатель за 2026 год. Если таблица за нужный год ещё не опубликована, уточните в своём воеводском управлении, какую сумму оно применяет, вместо того чтобы считать прошлогодние цифры действующими.
 
 !!! info "Для граждан Украины с PESEL UKR"
     К гражданам Украины со статусом UKR, которые ведут JDG по записи в CEIDG,
@@ -385,7 +386,7 @@ ZUS декларацией ZCNA), место проживания и доста�
 [1]: https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/cudzoziemcy-18053962/art-142
 [2]: https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/
 [3]: https://stat.gov.pl/wyszukiwarka/szukaj.html
-[4]: https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-w-sprawie-wysokosci-przecietnego-miesiecznego-wynagrodzenia-brutto-w-gospodarce-narodowej-w-wojewodztwach-w-2024-r-,295,11.html
+[4]: https://eli.gov.pl/api/acts/MP/2026/1161/text/O/M20261161.pdf
 [5]: https://arch-bip.ms.gov.pl/pl/rejestry-i-ewidencje/tlumacze-przysiegli/lista-tlumaczy-przysieglych/search.html
 [6]: https://migrant.wsc.mazowieckie.pl/wskazowki/oplaty
 [7]: https://www.gov.pl/web/dolnoslaski-uw/numery-rachunkow-bankowych
