@@ -4,7 +4,7 @@ on:
   pull_request:
     paths:
       - "**.md"
-      - ".github/workflows/markdown_linter_rules.yml"
+      - ".github/workflows/markdown_linter_rules.rb"
       - ".github/workflows/markdown_linter_checks.yml"
 
 permissions:
