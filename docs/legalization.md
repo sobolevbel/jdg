@@ -36,22 +36,24 @@ tags:
 ### Несколько рекомендуемых условий для легализации
 
 1. Активное ведение ИП не менее 3 месяцев
-2. Нужно заработать 12 средних месячных зарплат в `gospodarce narodowej` брутто, опубликованной GUS, в воеводстве, в котором подаете заявление на ВНЖ, согласно [Art. 142. закона об иностранцах][1]
+2. По критерию дохода согласно [Art. 142 закона об иностранцах][1] бизнес должен получить за налоговый год перед подачей не менее 12 средних месячных зарплат брутто в `gospodarce narodowej`. Берите показатель GUS за календарный год перед подачей в воеводстве, где у предприятия находится юридический адрес или место жительства. Закон также предусматривает альтернативы по числу работников или возможности выполнить эти условия в будущем.
 
 !!! note
-    Официально опубликованную информацию о средней месячной зарплате по воеводствам можно найти на официальном сайте GUS в разделе опубликованных документов [Opracowania sygnalne -> Komunikaty i Obwieszczenia -> Lista komunikatów i obwieszczeń][2]. Пример названия документа: `Obwieszczenie w sprawie wysokości przeciętnego miesięcznego wynagrodzenia brutto w gospodarce narodowej w województwach w 2024 roku`.
+    GUS публикует средние месячные зарплаты по воеводствам в разделе [Opracowania sygnalne -> Komunikaty i Obwieszczenia -> Lista komunikatów i obwieszczeń][2].
 
-    Либо воспользоваться [страницей поиска GUS][3] и ввести ключевым словом `Obwieszczenie w sprawie wysokości przeciętnego miesięcznego wynagrodzenia brutto w gospodarce narodowej w województwach` и выбрать самый актуальный документ.
+    Воспользуйтесь [страницей поиска GUS][3] с ключевой фразой `Obwieszczenie w sprawie przeciętnego miesięcznego wynagrodzenia brutto w gospodarce narodowej w województwach` и выберите таблицу за календарный год перед подачей, а не просто последний опубликованный документ.
 
-    На момент (19.11.2025) [актуальный документ][4] содержит среднюю зарплату по воеводствам за 2024 год, из которого следует, что эквивалент 12 зарплат для воеводства Варминско-Мазурского составляет **85 606,80** злотых, для Лодзинского **91 759,44** злотых, а для Мазовецкого **113 867,28** злотых.
-    Страница с документом содержит ссылки на подобные документы предыдущих годов, что наводит на мысль, что по этой же ссылке можно будет легко попасть в свежий документ следующего года.
+    [Официальная таблица за 2025 год][4] даёт следующие примеры суммы 12 зарплат для заявлений, поданных в **2026 году**: Варминско-Мазурское воеводство **93 592,92** злотых, Лодзинское **100 003,92** злотых, Мазовецкое **123 965,40** злотых.
 
-!!! info "Для граждан Украины с PESEL UKR"
-    К гражданам Украины со статусом UKR, которые ведут JDG по записи в CEIDG,
-    ужонд не применяет требование art. 142 ust. 1 pkt 3 о «размере или качестве»
-    бизнеса — в том числе критерий 12 средних зарплат. Это исключение из
-    spec-ustawy сохранено и после её сворачивания 5 марта 2026 года
-    ([коммуникат Мазовецкого воеводского ужонда][22]).
+    Для заявлений в 2027 году нужен показатель за 2026 год. Если таблица за нужный год ещё не опубликована, уточните в своём воеводском управлении, какую сумму оно применяет, вместо того чтобы считать прошлогодние цифры действующими.
+
+!!! info "Временное исключение для граждан Украины"
+    До **4 марта 2027 года включительно** в делах о временном ВНЖ для ведения бизнеса
+    к гражданам Украины, которые ведут деятельность на основании записи в CEIDG,
+    не применяют требования art. 142 ust. 1 pkt 3, в том числе критерий 12 средних
+    зарплат ([art. 42 ust. 12a специального закона][22]).
+    Сам этот пункт не требует статуса UKR. Остальные условия для получения ВНЖ сохраняются.
+    Для дел, рассматриваемых после этой даты, проверьте актуальные нормы.
 
 ## Общие советы по подготовке документов
 
@@ -385,7 +387,7 @@ ZUS декларацией ZCNA), место проживания и доста�
 [1]: https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/cudzoziemcy-18053962/art-142
 [2]: https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/
 [3]: https://stat.gov.pl/wyszukiwarka/szukaj.html
-[4]: https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-w-sprawie-wysokosci-przecietnego-miesiecznego-wynagrodzenia-brutto-w-gospodarce-narodowej-w-wojewodztwach-w-2024-r-,295,11.html
+[4]: https://eli.gov.pl/api/acts/MP/2026/1161/text/O/M20261161.pdf
 [5]: https://arch-bip.ms.gov.pl/pl/rejestry-i-ewidencje/tlumacze-przysiegli/lista-tlumaczy-przysieglych/search.html
 [6]: https://migrant.wsc.mazowieckie.pl/wskazowki/oplaty
 [7]: https://www.gov.pl/web/dolnoslaski-uw/numery-rachunkow-bankowych
@@ -402,5 +404,5 @@ ZUS декларацией ZCNA), место проживания и доста�
 [18]: https://docs.google.com/document/d/1bKkQ7xaDsLxtV7rxUktJKHls3-erNs9d/edit?usp=sharing&ouid=112481650166635701650&rtpof=true&sd=true
 [20]: https://konto.biznes.gov.pl/pl/moje-konto/moja-firma/dane-firmy
 [21]: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001044
-[22]: https://migrant.wsc.mazowieckie.pl/pl/komunikaty/zmiany-w-szczegolnych-zasadach-dotyczacych-legalnosci-pobytu-obywateli-ukrainy-na
+[22]: https://eli.gov.pl/api/acts/DU/2026/1293/text/U/D20261293Lj.pdf#page=21
 [23]: https://www.gov.pl/web/udsc/brak-zwrotu-oplaty-skarbowej-w-przypadku-odmowy-udzielenia-zezwolenia-pobytowego-odmowy-zmiany-zezwolenia-na-pobyt-czasowy-i-prace-odmowy-przedluzenia-wizy-lub-odmowy-wydania-wizy-schengen-na-granicy-i-w-przypadku-umorzenia-postepowania-w-takiej-sprawie

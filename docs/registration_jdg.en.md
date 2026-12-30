@@ -111,6 +111,16 @@ Publication consent is now separate for e-mail, website, phone and other contact
 
 Click **Wybierz kod PKD**, search by code or a description of the activity, select the appropriate items and click **Zapisz**. Keep one main code; additional codes should describe activities you actually plan to carry out.
 
+!!! warning "PKD 2025"
+    New registrations have used PKD 2025 since January 1, 2025. The transition period
+    through December 31, 2026 applies to older entries with PKD 2007, not to new
+    registrations. Update old codes yourself by that date if possible. Under
+    [Art. 12 of the Act of November 21, 2025][59], CEIDG automatically recodes
+    remaining entries by January 31, 2027 where possible. If automatic recoding
+    is impossible, CEIDG removes the entry ex officio after January 31, 2027.
+    Check the [official PKD migration guide][60] and make sure the new codes
+    describe your actual business activities.
+
 ![Поиск актуальных PKD, выбор кода и кнопка Zapisz][18]
 
 ### 8. Correspondence address
@@ -424,3 +434,5 @@ If something went wrong or you encountered problems, you can write to the [chat 
 [56]: https://konto.biznes.gov.pl/pl/moje-konto
 [57]: https://konto.biznes.gov.pl/pl/moje-konto/moja-firma/dane-firmy
 [58]: https://www.biznes.gov.pl/pl/portal/03175
+[59]: https://eli.gov.pl/eli/DU/2025/1792/ogl
+[60]: https://biznes.gov.pl/pl/portal/037205

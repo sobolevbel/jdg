@@ -7,6 +7,12 @@ tags:
 
 # Site changelog
 
+## December 2026
+
+- Clarified KSeF deadlines, the temporary 10 000 zł threshold, the continued availability of offline24 and the 2027 payment reference requirement in [VAT declarations][12].
+- Clarified the PKD 2025 transition and consequences for older CEIDG entries in the [registration guide][2].
+- Updated the [residence permit guide][13] with the 2025 regional GUS wage table for 2026 applications and explained how to select the applicable year. Clarified the scope and sunset of the temporary exception for Ukrainian citizens.
+
 ## November 2026
 
 - Fixed links to VAT-UE forms and VAT refund rules. Updated the [JDG workflow][11] with the steps for filing VAT-UE online and downloading the UPO.
@@ -222,3 +228,5 @@ tags:
 [9]: infakt_settings.md
 [10]: zus_chorobowe.md
 [11]: workflow.md
+[12]: declarations_vat.md
+[13]: legalization.md

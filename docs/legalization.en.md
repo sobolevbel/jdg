@@ -39,23 +39,24 @@ for submitting the wniosek — they may only come in handy for booking odbiór k
 ### Several recommended conditions for legalization
 
 1. Active operation of the sole proprietorship for at least 3 months
-2. You need to earn 12 average monthly gross salaries in `gospodarce narodowej`, published by GUS, in the voivodeship where you are submitting your residence permit application, according to [Art. 142. of the Act on Foreigners][12]
+2. Under the income route in [Art. 142 of the Act on Foreigners][12], the business must have earned at least 12 average monthly gross salaries in `gospodarce narodowej` in the tax year before filing. Use the GUS figure for the calendar year before filing in the voivodeship where the business has its registered office or residence. The law also allows alternative routes based on employment or the ability to meet those conditions in the future.
 
 !!! note
-    Officially published information about the average monthly salary by voivodeship can be found on the official GUS website in the published documents section [Opracowania sygnalne -> Komunikaty i Obwieszczenia -> Lista komunikatów i obwieszczeń][18]. Example document title: `Obwieszczenie w sprawie wysokości przeciętnego miesięcznego wynagrodzenia brutto w gospodarce narodowej w województwach w 2024 roku`.
+    GUS publishes regional wage figures in [Opracowania sygnalne -> Komunikaty i Obwieszczenia -> Lista komunikatów i obwieszczeń][18].
 
-    Alternatively, you can use the [GUS search page][19] and enter the keyword `Obwieszczenie w sprawie wysokości przeciętnego miesięcznego wynagrodzenia brutto w gospodarce narodowej w województwach` and select the most recent document.
+    Use the [GUS search page][19] with the keyword `Obwieszczenie w sprawie przeciętnego miesięcznego wynagrodzenia brutto w gospodarce narodowej w województwach` and choose the table for the calendar year before the application, not simply the latest published table.
 
-    As of (November 19, 2025), the [current document][20] contains the average salary by voivodeship for 2024, which shows that the equivalent of 12 salaries for Warmian-Masurian Voivodeship is **85,606.80** PLN, for Lodz Voivodeship — **91,759.44** PLN, and for Masovian Voivodeship — **113,867.28** PLN.
-    The page with the document contains links to similar documents from previous years, which suggests that the same link will make it easy to access the fresh document for the following year.
+    The [2025 official table][20] gives these examples of 12 monthly salaries for applications filed in **2026**: Warmian-Masurian Voivodeship **93,592.92** PLN, Lodz Voivodeship **100,003.92** PLN and Masovian Voivodeship **123,965.40** PLN.
 
-!!! info "For citizens of Ukraine with PESEL UKR"
-    For citizens of Ukraine with UKR status who run a JDG registered in CEIDG,
-    the office does not apply the art. 142 ust. 1 pkt 3 requirement on the
-    "size or quality" of the business — including the 12-average-salaries
-    criterion. This exemption from the special act was kept after its
-    wind-down on 5 March 2026
-    ([announcement of the Masovian voivodeship office][24]).
+    For applications filed in 2027 the relevant year is 2026. If its table is not yet published, check which amount the voivodeship office applies rather than assuming the 2025 figures remain valid.
+
+!!! info "Temporary exception for citizens of Ukraine"
+    Through **March 4, 2027**, Article 142(1)(3), including the 12-average-salaries
+    criterion, does not apply in temporary business-residence proceedings for
+    Ukrainian citizens carrying on business based on a CEIDG entry
+    ([Article 42(12a) of the special act][24]).
+    This provision itself does not require UKR status. Other residence permit
+    requirements still apply. For proceedings after this date, check the current rules.
 
 ## General tips for preparing documents
 
@@ -404,9 +405,9 @@ documents](#general-tips-for-preparing-documents).
 [17]: https://migrant.wsc.mazowieckie.pl/wskazowki/oplaty
 [18]: https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/
 [19]: https://stat.gov.pl/wyszukiwarka/szukaj.html
-[20]: https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-w-sprawie-wysokosci-przecietnego-miesiecznego-wynagrodzenia-brutto-w-gospodarce-narodowej-w-wojewodztwach-w-2024-r-,295,11.html
+[20]: https://eli.gov.pl/api/acts/MP/2026/1161/text/O/M20261161.pdf
 [21]: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001044
 [22]: https://www.gov.pl/web/dolnoslaski-uw/numery-rachunkow-bankowych
 [23]: https://www.gov.pl/web/uw-pomorski/oplaty-do-wnioskow
-[24]: https://migrant.wsc.mazowieckie.pl/pl/komunikaty/zmiany-w-szczegolnych-zasadach-dotyczacych-legalnosci-pobytu-obywateli-ukrainy-na
+[24]: https://eli.gov.pl/api/acts/DU/2026/1293/text/U/D20261293Lj.pdf#page=21
 [25]: https://www.gov.pl/web/udsc/brak-zwrotu-oplaty-skarbowej-w-przypadku-odmowy-udzielenia-zezwolenia-pobytowego-odmowy-zmiany-zezwolenia-na-pobyt-czasowy-i-prace-odmowy-przedluzenia-wizy-lub-odmowy-wydania-wizy-schengen-na-granicy-i-w-przypadku-umorzenia-postepowania-w-takiej-sprawie
