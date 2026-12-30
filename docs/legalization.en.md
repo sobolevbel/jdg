@@ -50,13 +50,13 @@ for submitting the wniosek — they may only come in handy for booking odbiór k
 
     For applications filed in 2027 the relevant year is 2026. If its table is not yet published, check which amount the voivodeship office applies rather than assuming the 2025 figures remain valid.
 
-!!! info "For citizens of Ukraine with PESEL UKR"
-    For citizens of Ukraine with UKR status who run a JDG registered in CEIDG,
-    the office does not apply the art. 142 ust. 1 pkt 3 requirement on the
-    "size or quality" of the business — including the 12-average-salaries
-    criterion. This exemption from the special act was kept after its
-    wind-down on 5 March 2026
-    ([announcement of the Masovian voivodeship office][24]).
+!!! info "Temporary exception for citizens of Ukraine"
+    Through **March 4, 2027**, Article 142(1)(3), including the 12-average-salaries
+    criterion, does not apply in temporary business-residence proceedings for
+    Ukrainian citizens carrying on business based on a CEIDG entry
+    ([Article 42(12a) of the special act][24]).
+    This provision itself does not require UKR status. Other residence permit
+    requirements still apply. For proceedings after this date, check the current rules.
 
 ## General tips for preparing documents
 
@@ -409,5 +409,5 @@ documents](#general-tips-for-preparing-documents).
 [21]: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001044
 [22]: https://www.gov.pl/web/dolnoslaski-uw/numery-rachunkow-bankowych
 [23]: https://www.gov.pl/web/uw-pomorski/oplaty-do-wnioskow
-[24]: https://migrant.wsc.mazowieckie.pl/pl/komunikaty/zmiany-w-szczegolnych-zasadach-dotyczacych-legalnosci-pobytu-obywateli-ukrainy-na
+[24]: https://eli.gov.pl/api/acts/DU/2026/1293/text/U/D20261293Lj.pdf#page=21
 [25]: https://www.gov.pl/web/udsc/brak-zwrotu-oplaty-skarbowej-w-przypadku-odmowy-udzielenia-zezwolenia-pobytowego-odmowy-zmiany-zezwolenia-na-pobyt-czasowy-i-prace-odmowy-przedluzenia-wizy-lub-odmowy-wydania-wizy-schengen-na-granicy-i-w-przypadku-umorzenia-postepowania-w-takiej-sprawie

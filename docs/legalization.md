@@ -47,12 +47,13 @@ tags:
 
     Для заявлений в 2027 году нужен показатель за 2026 год. Если таблица за нужный год ещё не опубликована, уточните в своём воеводском управлении, какую сумму оно применяет, вместо того чтобы считать прошлогодние цифры действующими.
 
-!!! info "Для граждан Украины с PESEL UKR"
-    К гражданам Украины со статусом UKR, которые ведут JDG по записи в CEIDG,
-    ужонд не применяет требование art. 142 ust. 1 pkt 3 о «размере или качестве»
-    бизнеса — в том числе критерий 12 средних зарплат. Это исключение из
-    spec-ustawy сохранено и после её сворачивания 5 марта 2026 года
-    ([коммуникат Мазовецкого воеводского ужонда][22]).
+!!! info "Временное исключение для граждан Украины"
+    До **4 марта 2027 года включительно** в делах о временном ВНЖ для ведения бизнеса
+    к гражданам Украины, которые ведут деятельность на основании записи в CEIDG,
+    не применяют требования art. 142 ust. 1 pkt 3, в том числе критерий 12 средних
+    зарплат ([art. 42 ust. 12a специального закона][22]).
+    Сам этот пункт не требует статуса UKR. Остальные условия для получения ВНЖ сохраняются.
+    Для дел, рассматриваемых после этой даты, проверьте актуальные нормы.
 
 ## Общие советы по подготовке документов
 
@@ -403,5 +404,5 @@ ZUS декларацией ZCNA), место проживания и доста�
 [18]: https://docs.google.com/document/d/1bKkQ7xaDsLxtV7rxUktJKHls3-erNs9d/edit?usp=sharing&ouid=112481650166635701650&rtpof=true&sd=true
 [20]: https://konto.biznes.gov.pl/pl/moje-konto/moja-firma/dane-firmy
 [21]: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001044
-[22]: https://migrant.wsc.mazowieckie.pl/pl/komunikaty/zmiany-w-szczegolnych-zasadach-dotyczacych-legalnosci-pobytu-obywateli-ukrainy-na
+[22]: https://eli.gov.pl/api/acts/DU/2026/1293/text/U/D20261293Lj.pdf#page=21
 [23]: https://www.gov.pl/web/udsc/brak-zwrotu-oplaty-skarbowej-w-przypadku-odmowy-udzielenia-zezwolenia-pobytowego-odmowy-zmiany-zezwolenia-na-pobyt-czasowy-i-prace-odmowy-przedluzenia-wizy-lub-odmowy-wydania-wizy-schengen-na-granicy-i-w-przypadku-umorzenia-postepowania-w-takiej-sprawie

@@ -20,8 +20,11 @@ VAT = Value Added Tax.
       KSeF — regardless of size or VAT status;
     - from **April 1, 2026** — everyone else must issue e-faktury too, **including those
       exempt from VAT** (zwolnieni podmiotowo and przedmiotowo);
-    - from **January 1, 2027** — the smallest businesses (invoiced sales up to 10 000 zł
-      brutto per month) — until that date they can keep issuing invoices the old way.
+    - Through **December 31, 2026**, a [temporary threshold][17] permits invoices outside
+      KSeF as long as the gross sales total on invoices otherwise subject to mandatory
+      KSeF does not exceed 10 000 zł per month. If exceeded, the obligation starts
+      with the invoice that exceeds the threshold and applies to all subsequent
+      in-scope invoices. This exception ends on **January 1, 2027**.
 
     - Through **December 31, 2026**, the transitional exception for invoices issued
       using cash registers outside KSeF applies.
@@ -173,3 +176,4 @@ Coming soon...
 [14]: https://eli.gov.pl/eli/DU/2026/1745/ogl
 [15]: https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/tryb-offline24/
 [16]: https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/
+[17]: https://ksef.podatki.gov.pl/ponizej-10-000-zl/

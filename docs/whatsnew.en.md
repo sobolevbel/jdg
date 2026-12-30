@@ -9,9 +9,9 @@ tags:
 
 ## December 2026
 
-- Clarified KSeF deadlines, the continued availability of offline24 and the 2027 payment reference requirement in [VAT declarations][12].
+- Clarified KSeF deadlines, the temporary 10 000 zł threshold, the continued availability of offline24 and the 2027 payment reference requirement in [VAT declarations][12].
 - Clarified the PKD 2025 transition and consequences for older CEIDG entries in the [registration guide][2].
-- Updated the [residence permit guide][13] with the 2025 regional GUS wage table for 2026 applications and explained how to select the applicable year.
+- Updated the [residence permit guide][13] with the 2025 regional GUS wage table for 2026 applications and explained how to select the applicable year. Clarified the scope and sunset of the temporary exception for Ukrainian citizens.
 
 ## November 2026
 
