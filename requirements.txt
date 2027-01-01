@@ -123,7 +123,7 @@ pymdown-extensions==12.3
     # via mkdocs-material
 python-dateutil==2.9.0.post0
     # via ghp-import
-python-slugify==9.2.0
+python-slugify==10.0.1
     # via -r requirements.in
 pyyaml==6.0.3
     # via
